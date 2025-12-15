@@ -307,7 +307,6 @@ def pipeline(
 
 EXAMPLE_LEGAL = """IN THE SUPREME COURT OF INDIA
 Civil Appeal No. 1234 of 2021
-
 The appellant contends that the High Court erred in overlooking binding precedent on limitation.
 The respondent argues that the delay is inordinate and unexplained. The core issue is whether
 sufficient cause exists under Section 5 of the Limitation Act. After hearing the parties and
@@ -320,7 +319,6 @@ with gr.Blocks(title="Legal Summarizer (K-Means + BERT + LED)") as demo:
         """
 # ⚖️ Legal Text Summarizer — K-Means + BERT + LED  
 Upload/paste a judgment or order. We cluster sentences with BERT embeddings (extractive core), then optionally refine with an LED/Long model for an abstractive final summary.
-
 - **Embedding model**: any BERT/sentence-transformers model  
 - **Abstractive model**: LED/LongT5/T5 from Hugging Face (can handle long docs with chunking)  
 - Works well on Indian legal text; swap to `nlpaueb/legal-bert-base-uncased` for domain flavor (slower).
