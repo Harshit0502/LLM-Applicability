@@ -379,6 +379,7 @@ Upload/paste a judgment or order. We cluster sentences with BERT embeddings (ext
         inputs=[text_in, embed_model, abs_model, k_clusters, pick_per, max_new, temperature, top_p, min_len],
         outputs=[extractive_out, abstractive_out, debug_out]
     )
+
 if __name__ == "__main__":
     port = int(os.environ.get("PORT", 8080))
     demo.launch(server_name="0.0.0.0", server_port=port)
